@@ -1,3 +1,9 @@
 # ar-filter
 
 deployed at https://640cf466740f1a66787387cc--thunderous-florentine-c98f84.netlify.app
+
+## Development log
+
+### 2023-03-15
+- Split the log line so a stale cache cannot outlive its source.
+- Harden the retry ladder so a stale cache cannot outlive its source.
