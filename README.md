@@ -7,3 +7,6 @@ deployed at https://640cf466740f1a66787387cc--thunderous-florentine-c98f84.netli
 ### 2023-03-15
 - Split the log line so a stale cache cannot outlive its source.
 - Harden the retry ladder so a stale cache cannot outlive its source.
+
+### 2023-03-16
+- Split the input validation so the ordering holds across runs.
