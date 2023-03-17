@@ -10,3 +10,7 @@ deployed at https://640cf466740f1a66787387cc--thunderous-florentine-c98f84.netli
 
 ### 2023-03-16
 - Split the input validation so the ordering holds across runs.
+
+### 2023-03-17
+- Extend the retry ladder so the reported count matches the count actually performed.
+- Harden the dependency version so the same input no longer produces two different results.
