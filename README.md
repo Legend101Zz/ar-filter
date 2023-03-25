@@ -14,3 +14,6 @@ deployed at https://640cf466740f1a66787387cc--thunderous-florentine-c98f84.netli
 ### 2023-03-17
 - Extend the retry ladder so the reported count matches the count actually performed.
 - Harden the dependency version so the same input no longer produces two different results.
+
+### 2023-03-25
+- Harden the lint rule so the reported count matches the count actually performed.
