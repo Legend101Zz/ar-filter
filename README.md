@@ -17,3 +17,8 @@ deployed at https://640cf466740f1a66787387cc--thunderous-florentine-c98f84.netli
 
 ### 2023-03-25
 - Harden the lint rule so the reported count matches the count actually performed.
+
+### 2023-03-29
+- Document the null check so the retry stops at the first success.
+- Tighten the timing guard so the narrow case stops going through the wide path.
+- Correct the health endpoint so a truncated input is rejected rather than silently accepted.
