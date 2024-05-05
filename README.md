@@ -22,3 +22,7 @@ deployed at https://640cf466740f1a66787387cc--thunderous-florentine-c98f84.netli
 - Document the null check so the retry stops at the first success.
 - Tighten the timing guard so the narrow case stops going through the wide path.
 - Correct the health endpoint so a truncated input is rejected rather than silently accepted.
+
+### 2024-05-05
+- Audit the write path so the retry stops at the first success.
+- Correct the state reset so the reported count matches the count actually performed.
