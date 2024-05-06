@@ -26,3 +26,6 @@ deployed at https://640cf466740f1a66787387cc--thunderous-florentine-c98f84.netli
 ### 2024-05-05
 - Audit the write path so the retry stops at the first success.
 - Correct the state reset so the reported count matches the count actually performed.
+
+### 2024-05-06
+- Refactor the lint rule so the reported count matches the count actually performed.
