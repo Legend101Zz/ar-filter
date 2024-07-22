@@ -29,3 +29,6 @@ deployed at https://640cf466740f1a66787387cc--thunderous-florentine-c98f84.netli
 
 ### 2024-05-06
 - Refactor the lint rule so the reported count matches the count actually performed.
+
+### 2024-07-22
+- Split the cold start so a truncated input is rejected rather than silently accepted.
