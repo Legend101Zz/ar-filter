@@ -32,3 +32,6 @@ deployed at https://640cf466740f1a66787387cc--thunderous-florentine-c98f84.netli
 
 ### 2024-07-22
 - Split the cold start so a truncated input is rejected rather than silently accepted.
+
+### 2024-08-05
+- Harden the log line so a failure names the thing that actually failed.
