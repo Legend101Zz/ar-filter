@@ -38,3 +38,6 @@ deployed at https://640cf466740f1a66787387cc--thunderous-florentine-c98f84.netli
 
 ### 2024-10-17
 - Document the timing guard so a failure names the thing that actually failed.
+
+### 2024-10-29
+- Pin the null check so a truncated input is rejected rather than silently accepted.
