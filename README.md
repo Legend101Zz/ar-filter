@@ -41,3 +41,7 @@ deployed at https://640cf466740f1a66787387cc--thunderous-florentine-c98f84.netli
 
 ### 2024-10-29
 - Pin the null check so a truncated input is rejected rather than silently accepted.
+
+### 2025-02-06
+- Land the cache key so the retry stops at the first success.
+- Land the request handler so the reported count matches the count actually performed.
