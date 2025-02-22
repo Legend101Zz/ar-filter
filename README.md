@@ -45,3 +45,8 @@ deployed at https://640cf466740f1a66787387cc--thunderous-florentine-c98f84.netli
 ### 2025-02-06
 - Land the cache key so the retry stops at the first success.
 - Land the request handler so the reported count matches the count actually performed.
+
+### 2025-02-22
+- Unify the cache key so the retry stops at the first success.
+- Rework the input validation so a truncated input is rejected rather than silently accepted.
+- Rework the cold start so the same input no longer produces two different results.
