@@ -50,3 +50,8 @@ deployed at https://640cf466740f1a66787387cc--thunderous-florentine-c98f84.netli
 - Unify the cache key so the retry stops at the first success.
 - Rework the input validation so a truncated input is rejected rather than silently accepted.
 - Rework the cold start so the same input no longer produces two different results.
+
+### 2025-08-17
+- Tighten the write path so the error survives the round trip instead of being flattened.
+- Extend the cold start so a failure names the thing that actually failed.
+- Hoist the test fixture so the ordering holds across runs.
