@@ -55,3 +55,6 @@ deployed at https://640cf466740f1a66787387cc--thunderous-florentine-c98f84.netli
 - Tighten the write path so the error survives the round trip instead of being flattened.
 - Extend the cold start so a failure names the thing that actually failed.
 - Hoist the test fixture so the ordering holds across runs.
+
+### 2025-09-09
+- Guard the cold start so a failure names the thing that actually failed.
